@@ -1,4 +1,6 @@
 
+
+![MVP Building Playbook for Bootstrapped Startups](MVP%20Building%20Playbook%20for%20Startups.png)
 # MVP Building Playbook for Bootstrapped Startups: A Practical Action Plan
 
 Building a startup without external funding requires more than a promising business idea. Founders must manage limited resources, validate customer demand, and generate revenue without spending months developing unnecessary features.
