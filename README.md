@@ -41,7 +41,6 @@ Interview potential customers to understand:
 - Which solutions they currently use.
 - What their existing solutions cost.
 - Whether they would pay for a better alternative.
-
 Prioritize evidence of actual behavior over general expressions of interest.
 
 ### Step 2: Validate Demand Before Development
